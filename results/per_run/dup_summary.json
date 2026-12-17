@@ -1,0 +1,27 @@
+{
+ "exact_duplicates_across_partitions": 0,
+ "test_train": {
+  "cos>=0.99": 0,
+  "cos>=0.97": 1,
+  "cos>=0.95": 69,
+  "ham<=4": 26,
+  "ham<=8": 324,
+  "ham<=8_and_cos>=0.95": 0
+ },
+ "validation_train": {
+  "cos>=0.99": 0,
+  "cos>=0.97": 2,
+  "cos>=0.95": 63,
+  "ham<=4": 44,
+  "ham<=8": 331,
+  "ham<=8_and_cos>=0.95": 0
+ },
+ "test_validation": {
+  "cos>=0.99": 0,
+  "cos>=0.97": 0,
+  "cos>=0.95": 20,
+  "ham<=4": 16,
+  "ham<=8": 185,
+  "ham<=8_and_cos>=0.95": 0
+ }
+}
